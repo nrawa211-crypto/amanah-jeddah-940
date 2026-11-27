@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مركز متابعة البلاغات 940 · الإدارة العامة لدعم وقياس أداء الرقابة</title><style>
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:"Helvetica Neue LT Arabic","IBM Plex Sans Arabic","Tajawal","Segoe UI",Tahoma,sans-serif;font-size:14px;min-height:100vh;overflow-x:clip}
+.num{font-variant-numeric:tabular-nums}
+.app{max-width:1240px;margin:0 auto;padding:26px 34px 34px;position:relative;z-index:1}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;gap:12px;align-items:center}.mk{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(140deg,#00AAB8,#3F2986)}
+.brand b{display:block;font-size:16px}.brand small{font-size:12px;opacity:.65}
+.mo{display:flex;gap:4px;border-radius:999px;padding:5px}.mo span{white-space:nowrap;padding:7px 16px;border-radius:999px;font-size:13px;opacity:.7}.mo span.on{opacity:1;font-weight:700}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;margin:34px 0 22px}
+.hero h1{margin:0;font-size:34px;font-weight:800;letter-spacing:-.4px}.hero p{margin:8px 0 0;font-size:14.5px;opacity:.7}
+.live{display:flex;align-items:center;gap:8px;font-size:13px;border-radius:999px;padding:8px 14px}
+.live i{width:8px;height:8px;border-radius:50%;background:#00AAB8;box-shadow:0 0 0 4px rgba(0,170,184,.25)}
+.tiles{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:16px}
+.t{cursor:pointer;transition:transform .15s;position:relative;border-radius:26px;padding:20px 20px 18px;overflow:hidden;display:flex;flex-direction:column;min-height:236px}
+.t .h{display:flex;justify-content:space-between;align-items:flex-start}
+.t .lb{font-size:14px;font-weight:700}.t .lb small{display:block;font-size:11.5px;font-weight:400;margin-top:3px;opacity:.7}
+.ar{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;cursor:pointer}
+.t .v{font-size:46px;font-weight:800;line-height:1;margin-top:auto;letter-spacing:-1px}.t .v em{font-style:normal;font-size:22px;margin-inline-start:2px}
+.t .s{font-size:12.5px;margin-top:8px;opacity:.8}
+.ring{position:absolute;left:18px;top:62px}
+.kv{display:flex;gap:10px;margin-top:12px}.kv div{flex:1;border-radius:14px;padding:8px 12px}.kv small{display:block;font-size:11.5px;opacity:.75}.kv b{font-size:18px}
+.spark{position:absolute;left:0;right:0;bottom:0;height:86px;opacity:.95}
+.tot .v{margin-top:14px}
+.panel{margin-top:16px;border-radius:26px;padding:22px 24px}
+.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.ph b{font-size:16px}.ph small{font-size:12.5px;opacity:.7;margin-inline-start:8px}
+.lg{display:flex;gap:14px;font-size:12px;opacity:.8}.lg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-inline-end:6px}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:10px 34px}
+.r{display:grid;grid-template-columns:26px 92px 1fr 170px;gap:12px;align-items:center;padding:7px 0}
+.r .k{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;font-size:12px;font-weight:700}
+.r .n{font-weight:700}.r .b{height:10px;border-radius:6px;display:flex;overflow:hidden;gap:2px}.r .b i{display:block;height:100%;border-radius:6px}
+.r .x{text-align:left}.r .x b{font-size:15px}.r .x small{font-size:11px;opacity:.65;margin-inline-start:8px}
+.ft{display:flex;justify-content:space-between;font-size:12px;opacity:.6;margin-top:16px;padding:0 4px}
+
+/* ===== A: داكن ===== */
+.A{background:radial-gradient(900px 500px at 85% -10%,rgba(0,170,184,.28),transparent 60%),radial-gradient(800px 600px at 0% 110%,rgba(124,92,196,.35),transparent 60%),linear-gradient(160deg,#20124D,#140B33 70%);color:#fff}
+.A .mo{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}.A .mo span.on{background:#fff;color:#3F2986}
+.A .live{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.A .hero h1 span{background:linear-gradient(90deg,#00AAB8,#8FE3EA);-webkit-background-clip:text;color:transparent}
+.A .t{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px)}
+.A .t.on{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 18px 40px -12px var(--c)}
+.A .ar{background:rgba(255,255,255,.1)}.A .t.on .ar{background:var(--c);transform:rotate(180deg)}
+.A .t .v{color:var(--c2)}
+.A .kv div{background:rgba(255,255,255,.07)}
+.A .panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.A .r .k{background:rgba(255,255,255,.08)}.A .r .b{background:rgba(255,255,255,.08)}
+/* ===== B: فاتح ملوّن ===== */
+.B{background:#FFFFFF;color:#1E1A33}
+.B .mo{background:#F6F4FB}.B .mo span.on{background:#3F2986;color:#fff}
+.B .live{background:#F6F4FB}
+.B .hero h1{color:#3F2986}.B .hero h1 span{color:#00AAB8}
+.B .t{color:#fff;background:var(--g);box-shadow:0 18px 36px -18px var(--c)}
+.B .t::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.09);left:-70px;top:-90px}
+.B .t::before{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.07);left:40px;bottom:-110px}
+.B .t>*{position:relative;z-index:1}.B .ring,.B .spark{position:absolute;z-index:1}
+.B .ar{background:rgba(255,255,255,.2);color:#fff}.B .t.on .ar{background:#fff;color:var(--c);transform:rotate(180deg)}
+.B .t.on{outline:3px solid #fff;outline-offset:-3px;box-shadow:0 0 0 4px var(--c),0 24px 40px -16px var(--c)}
+.B .kv div{background:rgba(255,255,255,.16)}
+.B .panel{background:#fff;border:1px solid #ECE9F4;box-shadow:0 12px 32px -18px rgba(63,41,134,.18)}
+.B .r .k{background:#F1EEF8;color:#3F2986}.B .r .b{background:#F1EEF8}.B .r .x b{color:var(--pc)}
+.B .t:hover{transform:translateY(-3px)}
+@media (max-width:1000px){.tiles{grid-template-columns:1fr 1fr}.rows{grid-template-columns:1fr}}
+@media (max-width:600px){.app{padding:18px 14px}.tiles{grid-template-columns:1fr}.hero{flex-direction:column;align-items:flex-start;gap:12px}.hero h1{font-size:26px}.r{grid-template-columns:24px 80px 1fr 90px;gap:8px}.ft{flex-direction:column;gap:6px}}
+.rng{display:flex;gap:10px;flex-wrap:wrap}
+.dp{display:flex;align-items:center;gap:8px;background:#F6F4FB;border:1px solid #ECE9F4;border-radius:14px;padding:8px 12px;color:#3F2986;cursor:pointer;transition:border-color .15s}
+.dp:focus-within,.dp:hover{border-color:#00AAB8}
+.dp span{font-size:13px;font-weight:700}
+.dp input{border:0;background:none;font:inherit;font-size:14px;color:#1E1A33;outline:0;cursor:pointer;font-variant-numeric:tabular-nums}
+.dp input{color-scheme:light}
+.dp input::-webkit-calendar-picker-indicator{opacity:1;filter:none;cursor:pointer;width:20px;height:20px;background:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='3'/%3E%3Cpath d='M3 10h18M8 3v4M16 3v4'/%3E%3C/svg%3E") center/20px no-repeat}
+.go{display:flex;align-items:center;gap:8px;border:0;border-radius:14px;padding:0 18px;background:#3F2986;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:background .15s,box-shadow .15s}
+.go:hover{background:#2E1D66}.go.pend{background:#00AAB8;box-shadow:0 0 0 4px rgba(0,170,184,.22)}
+.r .x .dd{display:flex;gap:10px;justify-content:flex-end;font-size:11px;opacity:1;color:#6E6A80;margin:2px 0 0}.r .x .dd b{font-size:11.5px;color:#1E1A33}
+.tbl{display:flex;flex-direction:column}
+.tr{display:grid;gap:14px;align-items:center;padding:9px 6px;border-bottom:1px solid #F1EEF8}
+.tr:last-child{border-bottom:0}
+.tr.th{padding-top:0;font-size:12px;color:#6E6A80;font-weight:700;border-bottom:1px solid #ECE9F4}
+.tr .c{text-align:center;white-space:nowrap}
+.tr.th .c i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.tr .bb{font-weight:800;font-size:15px;color:#1E1A33}.tr .pcv{color:var(--pc)}
+.tr .k{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;font-size:12px;font-weight:700;background:#F1EEF8;color:#3F2986}
+.tr .n{font-weight:700}
+.tr .b{height:10px;border-radius:6px;display:flex;overflow:hidden;gap:2px;background:#F1EEF8}.tr .b i{display:block;height:100%;border-radius:6px}
+@media (max-width:700px){.tr{gap:8px}.tr .b{display:none}}
+.B .t .ico{position:absolute;left:22px;top:70px;width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);color:#fff;z-index:1}
+.avail{flex-basis:100%;font-size:11.5px;color:#6E6A80;text-align:right}
+.empty{padding:30px;text-align:center;color:#6E6A80}
+</style></head><body class="B"><div class="app">
+<div class="nav"><div class="brand"><div class="mk">940</div><div><b>مركز متابعة البلاغات</b><small>الإدارة العامة لدعم وقياس أداء الرقابة</small></div></div>
+<div class="live"><i></i><span id="hU"></span></div></div>
+<div class="hero"><div class="rng"><label class="dp"><span>من</span><input type="date" id="dF" min="2020-01-01"></label><label class="dp"><span>إلى</span><input type="date" id="dT" min="2020-01-01"></label><button type="button" class="go" id="dGo"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>عرض</button></div></div>
+<div class="tiles" id="tiles"></div>
+<div class="panel" id="panel"></div>
+<div class="ft"><span>المصدر: منصة مكين</span></div>
+</div><script>
+const R={"mun": ["ابحر", "ذهبان", "ثول", "المطار", "الجامعة", "طيبة", "العزيزية", "ام السلم", "بريمان", "الجنوب", "جدة الجديدة"], "rows": [["2026-11-01", 0, 5, 4, 1, 4, 1, 0, 1, 0, 0, 4], ["2026-11-01", 3, 7, 7, 0, 7, 4, 2, 6, 1, 4, 2], ["2026-11-01", 4, 6, 5, 1, 5, 5, 3, 4, 0, 0, 5], ["2026-11-01", 5, 8, 8, 0, 8, 6, 1, 5, 2, 2, 4], ["2026-11-01", 6, 5, 4, 1, 4, 0, 1, 5, 0, 1, 3], ["2026-11-01", 7, 10, 8, 2, 8, 2, 1, 8, 0, 0, 8], ["2026-11-01", 8, 8, 8, 0, 8, 4, 4, 8, 0, 0, 8], ["2026-11-01", 9, 4, 4, 0, 4, 3, 1, 3, 0, 1, 3], ["2026-11-01", 10, 7, 7, 0, 7, 2, 1, 5, 0, 0, 7], ["2026-11-02", 0, 13, 8, 5, 8, 3, 4, 8, 0, 0, 8], ["2026-11-02", 3, 11, 6, 5, 6, 2, 2, 4, 2, 1, 3], ["2026-11-02", 4, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-02", 5, 3, 3, 0, 3, 1, 2, 2, 0, 1, 2], ["2026-11-02", 6, 3, 3, 0, 3, 0, 0, 1, 0, 0, 3], ["2026-11-02", 7, 10, 9, 1, 9, 2, 0, 6, 1, 0, 8], ["2026-11-02", 8, 7, 7, 0, 7, 4, 2, 6, 2, 2, 3], ["2026-11-02", 9, 4, 3, 1, 3, 2, 0, 2, 0, 2, 1], ["2026-11-02", 10, 6, 5, 1, 5, 4, 2, 3, 1, 0, 4], ["2026-11-03", 0, 5, 5, 0, 5, 1, 1, 2, 0, 0, 5], ["2026-11-03", 3, 5, 4, 1, 4, 3, 2, 3, 1, 0, 3], ["2026-11-03", 4, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-03", 5, 4, 3, 1, 3, 3, 0, 1, 0, 1, 2], ["2026-11-03", 6, 14, 13, 1, 13, 1, 2, 3, 1, 0, 12], ["2026-11-03", 7, 10, 9, 1, 9, 4, 3, 5, 1, 0, 8], ["2026-11-03", 8, 10, 10, 0, 10, 8, 4, 6, 4, 0, 6], ["2026-11-03", 9, 5, 5, 0, 5, 2, 1, 2, 0, 0, 5], ["2026-11-03", 10, 5, 5, 0, 5, 4, 1, 3, 0, 0, 5], ["2026-11-04", 0, 6, 6, 0, 6, 2, 1, 4, 0, 0, 6], ["2026-11-04", 1, 2, 2, 0, 2, 2, 0, 1, 0, 0, 2], ["2026-11-04", 2, 2, 2, 0, 2, 2, 0, 1, 0, 0, 2], ["2026-11-04", 3, 4, 4, 0, 4, 2, 2, 2, 0, 1, 3], ["2026-11-04", 5, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1], ["2026-11-04", 6, 5, 5, 0, 5, 0, 2, 4, 1, 0, 4], ["2026-11-04", 7, 5, 5, 0, 5, 1, 2, 3, 2, 0, 3], ["2026-11-04", 8, 3, 3, 0, 3, 1, 0, 3, 0, 2, 1], ["2026-11-04", 9, 10, 10, 0, 10, 9, 3, 9, 0, 0, 10], ["2026-11-04", 10, 2, 2, 0, 2, 1, 1, 1, 0, 0, 2], ["2026-11-05", 0, 7, 6, 1, 6, 0, 1, 1, 0, 0, 6], ["2026-11-05", 1, 1, 1, 0, 1, 0, 0, 1, 0, 0, 1], ["2026-11-05", 3, 4, 2, 2, 2, 1, 1, 1, 0, 1, 1], ["2026-11-05", 4, 2, 2, 0, 2, 0, 2, 2, 0, 0, 2], ["2026-11-05", 5, 8, 6, 2, 6, 0, 0, 2, 0, 2, 4], ["2026-11-05", 6, 3, 3, 0, 3, 0, 1, 2, 0, 0, 3], ["2026-11-05", 7, 4, 4, 0, 4, 1, 1, 4, 0, 1, 3], ["2026-11-05", 8, 4, 4, 0, 4, 2, 1, 3, 1, 0, 3], ["2026-11-05", 9, 4, 4, 0, 4, 0, 1, 3, 0, 0, 4], ["2026-11-05", 10, 3, 3, 0, 3, 2, 1, 1, 0, 0, 3], ["2026-11-06", 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1], ["2026-11-06", 1, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-06", 3, 7, 7, 0, 7, 5, 3, 6, 0, 1, 6], ["2026-11-06", 5, 4, 4, 0, 4, 4, 2, 4, 3, 0, 1], ["2026-11-06", 6, 3, 3, 0, 3, 0, 2, 2, 1, 0, 2], ["2026-11-06", 7, 7, 6, 1, 6, 4, 0, 7, 2, 0, 4], ["2026-11-06", 8, 6, 6, 0, 6, 3, 1, 4, 0, 0, 6], ["2026-11-06", 10, 5, 5, 0, 5, 1, 3, 4, 0, 0, 5], ["2026-11-07", 0, 13, 7, 6, 7, 1, 1, 3, 0, 1, 6], ["2026-11-07", 1, 4, 4, 0, 4, 4, 1, 2, 0, 0, 4], ["2026-11-07", 3, 10, 8, 2, 8, 6, 3, 6, 1, 2, 5], ["2026-11-07", 5, 4, 4, 0, 4, 3, 1, 2, 0, 1, 3], ["2026-11-07", 6, 5, 4, 1, 4, 0, 1, 2, 0, 1, 4], ["2026-11-07", 7, 2, 2, 0, 2, 2, 0, 1, 0, 0, 2], ["2026-11-07", 8, 5, 5, 0, 5, 4, 0, 3, 0, 1, 4], ["2026-11-07", 9, 12, 12, 0, 12, 10, 2, 9, 0, 4, 8], ["2026-11-07", 10, 7, 7, 0, 7, 5, 2, 2, 0, 1, 6], ["2026-11-08", 0, 10, 5, 5, 5, 2, 4, 5, 0, 0, 5], ["2026-11-08", 3, 8, 8, 0, 8, 4, 4, 6, 2, 0, 6], ["2026-11-08", 4, 56, 3, 53, 3, 2, 1, 1, 0, 1, 2], ["2026-11-08", 5, 2, 2, 0, 2, 1, 2, 2, 0, 1, 1], ["2026-11-08", 6, 2, 1, 1, 1, 0, 1, 1, 0, 0, 1], ["2026-11-08", 7, 7, 4, 3, 4, 3, 1, 3, 0, 0, 4], ["2026-11-08", 8, 5, 5, 0, 5, 4, 1, 5, 0, 4, 1], ["2026-11-08", 9, 14, 12, 2, 12, 5, 2, 6, 2, 0, 10], ["2026-11-08", 10, 1, 1, 0, 1, 0, 1, 1, 0, 0, 1], ["2026-11-09", 0, 9, 4, 5, 4, 3, 2, 4, 0, 0, 4], ["2026-11-09", 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0], ["2026-11-09", 3, 4, 3, 1, 3, 2, 1, 2, 0, 0, 3], ["2026-11-09", 4, 6, 1, 5, 1, 1, 0, 0, 0, 0, 1], ["2026-11-09", 5, 8, 0, 8, 0, 0, 0, 0, 0, 0, 0], ["2026-11-09", 6, 5, 4, 1, 4, 3, 1, 1, 1, 2, 2], ["2026-11-09", 7, 8, 8, 0, 8, 6, 0, 8, 2, 0, 6], ["2026-11-09", 8, 4, 4, 0, 4, 2, 0, 3, 0, 2, 2], ["2026-11-09", 9, 7, 7, 0, 7, 7, 2, 5, 0, 1, 6], ["2026-11-09", 10, 5, 5, 0, 5, 2, 2, 3, 0, 0, 5], ["2026-11-10", 0, 6, 5, 1, 5, 2, 4, 5, 0, 0, 5], ["2026-11-10", 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 1], ["2026-11-10", 2, 1, 1, 0, 1, 0, 0, 1, 0, 0, 1], ["2026-11-10", 3, 7, 7, 0, 7, 5, 2, 4, 0, 2, 5], ["2026-11-10", 4, 31, 3, 28, 3, 2, 0, 3, 1, 1, 1], ["2026-11-10", 5, 13, 2, 11, 2, 1, 0, 1, 0, 0, 2], ["2026-11-10", 6, 9, 8, 1, 8, 2, 2, 6, 1, 0, 7], ["2026-11-10", 7, 13, 13, 0, 13, 9, 4, 8, 1, 1, 11], ["2026-11-10", 8, 13, 13, 0, 13, 6, 3, 8, 2, 1, 10], ["2026-11-10", 9, 8, 7, 1, 7, 7, 2, 3, 0, 0, 7], ["2026-11-10", 10, 6, 6, 0, 6, 3, 3, 5, 0, 0, 6], ["2026-11-11", 0, 9, 7, 2, 7, 0, 5, 7, 0, 0, 7], ["2026-11-11", 1, 2, 2, 0, 2, 1, 0, 1, 0, 0, 2], ["2026-11-11", 3, 5, 5, 0, 5, 2, 3, 5, 0, 1, 4], ["2026-11-11", 4, 3, 3, 0, 3, 2, 2, 2, 0, 1, 2], ["2026-11-11", 5, 1, 1, 0, 1, 0, 0, 0, 0, 1, 0], ["2026-11-11", 6, 8, 6, 2, 6, 1, 3, 4, 0, 1, 6], ["2026-11-11", 7, 3, 3, 0, 3, 2, 1, 2, 0, 1, 2], ["2026-11-11", 8, 7, 7, 0, 7, 6, 4, 6, 0, 3, 4], ["2026-11-11", 9, 8, 7, 1, 7, 4, 1, 3, 0, 3, 4], ["2026-11-11", 10, 4, 4, 0, 4, 3, 2, 4, 1, 0, 3], ["2026-11-12", 0, 4, 3, 1, 3, 0, 3, 4, 0, 0, 3], ["2026-11-12", 1, 2, 1, 1, 1, 1, 1, 1, 0, 0, 1], ["2026-11-12", 2, 1, 1, 0, 1, 0, 0, 1, 0, 0, 1], ["2026-11-12", 3, 10, 10, 0, 10, 5, 6, 8, 0, 3, 7], ["2026-11-12", 4, 5, 5, 0, 5, 5, 2, 3, 1, 0, 4], ["2026-11-12", 5, 5, 4, 1, 4, 3, 1, 4, 1, 1, 2], ["2026-11-12", 6, 6, 6, 0, 6, 0, 0, 4, 3, 0, 3], ["2026-11-12", 7, 9, 9, 0, 9, 0, 2, 6, 1, 0, 8], ["2026-11-12", 8, 1, 1, 0, 1, 1, 0, 0, 0, 0, 1], ["2026-11-12", 9, 5, 4, 1, 4, 3, 1, 4, 1, 1, 3], ["2026-11-12", 10, 3, 3, 0, 3, 1, 3, 3, 0, 1, 2], ["2026-11-13", 0, 2, 2, 0, 2, 0, 1, 2, 0, 0, 2], ["2026-11-13", 1, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-13", 3, 6, 6, 0, 6, 5, 3, 5, 0, 1, 5], ["2026-11-13", 4, 3, 3, 0, 3, 3, 2, 2, 0, 0, 3], ["2026-11-13", 5, 5, 5, 0, 5, 4, 1, 2, 1, 0, 4], ["2026-11-13", 6, 7, 4, 3, 4, 1, 3, 7, 2, 0, 2], ["2026-11-13", 7, 12, 11, 1, 11, 1, 1, 9, 0, 2, 9], ["2026-11-13", 8, 6, 6, 0, 6, 4, 2, 5, 0, 1, 5], ["2026-11-13", 9, 4, 4, 0, 4, 3, 0, 2, 0, 0, 4], ["2026-11-13", 10, 4, 4, 0, 4, 1, 1, 1, 0, 0, 4], ["2026-11-14", 0, 7, 4, 3, 4, 0, 2, 5, 0, 0, 4], ["2026-11-14", 2, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-14", 3, 7, 6, 1, 6, 6, 1, 1, 0, 3, 3], ["2026-11-14", 4, 4, 4, 0, 4, 4, 1, 1, 1, 0, 3], ["2026-11-14", 5, 3, 3, 0, 3, 2, 2, 3, 0, 0, 3], ["2026-11-14", 6, 7, 5, 2, 5, 2, 5, 7, 2, 1, 2], ["2026-11-14", 7, 20, 17, 3, 17, 1, 1, 18, 0, 2, 15], ["2026-11-14", 8, 6, 6, 0, 6, 4, 0, 4, 0, 2, 4], ["2026-11-14", 9, 3, 2, 1, 2, 1, 1, 2, 0, 0, 2], ["2026-11-14", 10, 6, 5, 1, 5, 2, 2, 2, 0, 0, 5], ["2026-11-15", 0, 12, 11, 1, 11, 1, 2, 10, 0, 0, 11], ["2026-11-15", 3, 7, 7, 0, 7, 5, 2, 7, 0, 2, 5], ["2026-11-15", 4, 3, 3, 0, 3, 2, 0, 1, 1, 0, 2], ["2026-11-15", 5, 10, 3, 7, 3, 2, 0, 2, 0, 1, 2], ["2026-11-15", 6, 7, 3, 4, 3, 0, 2, 3, 0, 0, 3], ["2026-11-15", 7, 12, 11, 1, 11, 0, 1, 9, 1, 0, 10], ["2026-11-15", 8, 5, 5, 0, 5, 4, 1, 4, 0, 1, 4], ["2026-11-15", 9, 7, 6, 1, 6, 6, 2, 5, 3, 0, 3], ["2026-11-15", 10, 10, 10, 0, 10, 3, 3, 5, 0, 0, 10], ["2026-11-16", 0, 12, 7, 5, 7, 0, 0, 4, 0, 0, 7], ["2026-11-16", 1, 2, 1, 1, 1, 0, 0, 1, 0, 0, 1], ["2026-11-16", 3, 5, 5, 0, 5, 5, 2, 5, 3, 1, 1], ["2026-11-16", 4, 7, 7, 0, 7, 6, 1, 2, 0, 0, 7], ["2026-11-16", 5, 15, 4, 11, 4, 3, 0, 1, 0, 1, 3], ["2026-11-16", 6, 10, 1, 9, 1, 1, 4, 10, 1, 0, 0], ["2026-11-16", 7, 10, 6, 4, 6, 0, 3, 5, 0, 1, 6], ["2026-11-16", 8, 10, 10, 0, 10, 6, 2, 8, 0, 5, 5], ["2026-11-16", 9, 9, 8, 1, 8, 6, 2, 5, 1, 0, 7], ["2026-11-16", 10, 13, 12, 1, 12, 4, 5, 9, 0, 2, 10], ["2026-11-17", 0, 6, 5, 1, 5, 1, 0, 2, 0, 0, 5], ["2026-11-17", 1, 5, 5, 0, 5, 2, 0, 0, 0, 0, 5], ["2026-11-17", 3, 36, 8, 28, 8, 8, 3, 6, 2, 1, 5], ["2026-11-17", 4, 7, 7, 0, 7, 6, 1, 4, 0, 0, 7], ["2026-11-17", 5, 8, 5, 3, 5, 5, 1, 5, 0, 1, 4], ["2026-11-17", 6, 25, 0, 25, 0, 0, 4, 6, 0, 0, 0], ["2026-11-17", 7, 11, 4, 7, 4, 1, 2, 9, 0, 0, 4], ["2026-11-17", 8, 9, 9, 0, 9, 4, 2, 7, 0, 2, 7], ["2026-11-17", 9, 8, 7, 1, 7, 6, 1, 4, 0, 0, 7], ["2026-11-17", 10, 17, 16, 1, 16, 8, 8, 8, 0, 0, 16], ["2026-11-18", 0, 8, 4, 4, 4, 1, 1, 4, 0, 0, 4], ["2026-11-18", 1, 1, 1, 0, 1, 0, 0, 1, 0, 0, 1], ["2026-11-18", 3, 16, 15, 1, 15, 13, 5, 13, 2, 2, 11], ["2026-11-18", 4, 3, 3, 0, 3, 3, 1, 1, 0, 1, 2], ["2026-11-18", 5, 4, 3, 1, 3, 2, 2, 3, 1, 0, 2], ["2026-11-18", 6, 15, 0, 15, 0, 0, 4, 6, 0, 0, 0], ["2026-11-18", 7, 10, 3, 7, 3, 2, 2, 9, 0, 1, 3], ["2026-11-18", 8, 11, 11, 0, 11, 7, 7, 11, 1, 1, 9], ["2026-11-18", 9, 11, 7, 4, 7, 4, 5, 9, 0, 1, 7], ["2026-11-18", 10, 6, 2, 4, 2, 2, 4, 4, 1, 0, 1], ["2026-11-19", 0, 12, 6, 4, 6, 6, 2, 7, 0, 0, 6], ["2026-11-19", 1, 2, 2, 0, 2, 2, 0, 1, 0, 0, 2], ["2026-11-19", 3, 21, 11, 10, 11, 11, 5, 9, 0, 2, 9], ["2026-11-19", 4, 2, 2, 0, 2, 2, 1, 1, 0, 1, 1], ["2026-11-19", 5, 6, 5, 0, 5, 5, 3, 5, 0, 1, 4], ["2026-11-19", 6, 16, 1, 9, 1, 1, 4, 5, 0, 0, 1], ["2026-11-19", 7, 15, 2, 8, 2, 2, 3, 14, 0, 1, 2], ["2026-11-19", 8, 9, 9, 0, 9, 9, 2, 8, 0, 0, 9], ["2026-11-19", 9, 7, 7, 0, 7, 7, 2, 4, 1, 0, 6], ["2026-11-19", 10, 2, 2, 0, 2, 2, 0, 0, 0, 0, 2], ["2026-11-20", 0, 8, 1, 0, 1, 1, 1, 5, 0, 0, 1], ["2026-11-20", 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 1], ["2026-11-20", 3, 11, 11, 0, 11, 11, 1, 8, 0, 1, 10], ["2026-11-20", 5, 7, 6, 0, 6, 6, 5, 6, 0, 1, 5], ["2026-11-20", 6, 10, 0, 0, 0, 0, 1, 4, 0, 0, 0], ["2026-11-20", 7, 12, 3, 0, 3, 3, 7, 10, 0, 0, 3], ["2026-11-20", 8, 4, 4, 0, 4, 4, 3, 4, 0, 0, 4], ["2026-11-20", 9, 7, 3, 0, 3, 3, 2, 5, 0, 1, 2], ["2026-11-20", 10, 10, 2, 0, 2, 2, 2, 5, 0, 1, 1], ["2026-11-21", 0, 9, 0, 0, 0, 0, 3, 9, 0, 0, 0], ["2026-11-21", 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0], ["2026-11-21", 2, 1, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-21", 3, 19, 18, 0, 18, 18, 8, 16, 2, 3, 13], ["2026-11-21", 4, 10, 10, 0, 10, 10, 1, 2, 0, 0, 10], ["2026-11-21", 5, 5, 5, 0, 5, 5, 3, 5, 0, 0, 5], ["2026-11-21", 6, 15, 0, 0, 0, 0, 2, 6, 0, 0, 0], ["2026-11-21", 7, 7, 2, 0, 2, 2, 2, 5, 0, 0, 2], ["2026-11-21", 8, 6, 6, 0, 6, 6, 3, 5, 0, 2, 4], ["2026-11-21", 9, 3, 2, 0, 2, 2, 0, 2, 0, 0, 2], ["2026-11-21", 10, 12, 10, 0, 10, 10, 8, 10, 0, 0, 10], ["2026-11-22", 0, 16, 0, 0, 0, 0, 3, 7, 0, 0, 0], ["2026-11-22", 1, 3, 0, 0, 0, 0, 1, 1, 0, 0, 0], ["2026-11-22", 2, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0], ["2026-11-22", 3, 30, 21, 0, 21, 21, 8, 23, 1, 2, 19], ["2026-11-22", 4, 5, 3, 0, 3, 3, 0, 2, 0, 1, 3], ["2026-11-22", 5, 4, 3, 0, 3, 3, 0, 2, 1, 0, 2], ["2026-11-22", 6, 19, 0, 0, 0, 0, 4, 7, 0, 0, 0], ["2026-11-22", 7, 4, 2, 0, 2, 2, 1, 3, 0, 0, 2], ["2026-11-22", 8, 12, 9, 0, 9, 9, 2, 9, 0, 1, 8], ["2026-11-22", 9, 9, 6, 0, 6, 6, 2, 3, 0, 0, 6], ["2026-11-22", 10, 11, 1, 0, 1, 1, 6, 9, 0, 0, 1], ["2026-11-23", 0, 13, 0, 0, 0, 0, 9, 13, 0, 0, 0], ["2026-11-23", 1, 5, 1, 0, 1, 1, 2, 4, 0, 0, 1], ["2026-11-23", 3, 8, 1, 0, 1, 1, 1, 6, 0, 1, 1], ["2026-11-23", 4, 6, 5, 0, 5, 5, 0, 0, 0, 0, 5], ["2026-11-23", 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0], ["2026-11-23", 7, 11, 0, 0, 0, 0, 4, 8, 0, 0, 0], ["2026-11-23", 8, 4, 0, 0, 0, 0, 2, 4, 0, 0, 0], ["2026-11-23", 9, 5, 1, 0, 1, 1, 0, 1, 0, 0, 1], ["2026-11-23", 10, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]], "min": "2026-11-01", "max": "2026-11-23", "updated": "2026-11-23 16:49", "check": {"rows": 3239, "sections": {"blg": 1641, "car": 475, "mkt": 88, "bld": 76, "rej": 959}, "blg": 1641}},TH='B';let OPEN=null;const n=v=>v.toLocaleString('en'),P=(a,b)=>b?Math.round(a/b*1000)/10:0;
+const AR=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const fmt=s=>{const [y,m,d]=s.split('-').map(Number);return `${d} ${AR[m-1]} ${y}`;};
+const chev='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>';
+const ring=(p,c,tr)=>{const r=34,C=2*Math.PI*r;return `<svg class="ring" width="84" height="84" viewBox="0 0 84 84" style="transform:rotate(-90deg)"><circle cx="42" cy="42" r="${r}" fill="none" stroke="${tr}" stroke-width="10"/><circle cx="42" cy="42" r="${r}" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C*p/100} ${C}"/></svg>`;};
+const tr='rgba(255,255,255,.22)';
+const sv=p=>`<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const ICO={wc:sv('<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>'),sla:sv('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M10 2h4M12 2v3"/>'),sat:sv('<circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="2.6"/>')};
+const dF=document.getElementById('dF'),dT=document.getElementById('dT');
+dT.value=R.max;dF.value=R.max.slice(0,8)+'01'<R.min?R.min:R.max.slice(0,8)+'01';
+document.getElementById('hU').textContent='آخر تحديث '+fmt(R.updated.slice(0,10));
+let D,A,M,K;
+function agg(){let f=dF.value||R.min,t=dT.value||R.max;if(f>t){[f,t]=[t,f];}
+ const z=()=>({n:0,done:0,open:0,late:0,sla:[0,0],wc:[0,0],sat:[0,0,0]});const all=z(),mm=R.mun.map(m=>Object.assign({m},z())),day={};
+ for(const r of R.rows){if(r[0]<f||r[0]>t)continue;for(const o of [all,mm[r[1]]]){o.n+=r[2];o.done+=r[3];o.open+=r[2]-r[3];o.late+=r[4];o.sla[1]+=r[5];o.sla[0]+=r[6];o.wc[0]+=r[7];o.wc[1]+=r[8];o.sat[0]+=r[9];o.sat[1]+=r[10];o.sat[2]+=r[11];}day[r[0]]=(day[r[0]]||0)+r[2];}
+ const dl=[];for(let d=new Date(f+'T00:00:00Z');d<=new Date(t+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+1))dl.push(day[d.toISOString().slice(0,10)]||0);
+ A=all;M=mm;D={daily:dl};
+ K={tot:{t:'عدد البلاغات',sub:'الواردة خلال الفترة',c:'#7C5CC4',c2:'#fff',g:'linear-gradient(150deg,#5B3FB0,#3F2986 60%,#2E1D66)'},
+ wc:{t:'الإغلاق الخاطئ',sub:'',c:'#1C9FC0',c2:'#7FD3E8',g:'linear-gradient(150deg,#1890AE,#00728F 60%,#005A72)',p:P(...A.wc),s:`${n(A.wc[0])} بلاغ إغلاق خاطئ`},
+ sla:{t:'ضمن الزمن المعياري',sub:'من البلاغات المغلقة',c:'#00AAB8',c2:'#5FE0EA',g:'linear-gradient(150deg,#19C2CF,#00AAB8 55%,#00899A)',p:P(...A.sla),s:`${n(A.sla[0])} من ${n(A.sla[1])} بلاغ مغلق`},
+ sat:{t:'رضا المستفيد',sub:'من البلاغات المقيَّمة',c:'#F8971D',c2:'#FFC27A',g:'linear-gradient(150deg,#FFAE45,#F8971D 55%,#E07F08)',p:P(A.sat[0],A.sat[0]+A.sat[1]),s:`${n(A.sat[0])} راضٍ · ${n(A.sat[1])} غير راضٍ`}};}
+function spark(c){const dl=D.daily;if(dl.length<2)return '';const mx=Math.max(1,...dl),W=400,H=86;const pts=dl.map((v,i)=>[W-i*(W/(dl.length-1)),H-8-v/mx*(H-22)]);
+ const path='M'+pts.map(p=>p.map(x=>x.toFixed(1)).join(' ')).join(' L');
+ return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs><path d="${path} L0 ${H} L${W} ${H}Z" fill="url(#sg)"/><path d="${path}" fill="none" stroke="${c}" stroke-width="2.5"/></svg>`;}
+function render(){agg();document.getElementById('tiles').innerHTML=Object.entries(K).map(([k,x])=>{const on=k===OPEN?'on':'';
+ if(k==='tot')return `<div class="t tot ${on}" data-k="tot" style="--c:${x.c};--c2:${x.c2};--g:${x.g}"><div class="h"><div class="lb">${x.t}${x.sub?`<small>${x.sub}</small>`:''}</div><div class="ar">${chev}</div></div><div class="v num">${n(A.n)}</div>
+  <div class="kv"><div><small>مغلق</small><b class="num">${n(A.done)}</b></div><div><small>مفتوح</small><b class="num">${n(A.open)}</b></div><div><small>متأخر</small><b class="num">${n(A.late)}</b></div></div><div style="height:70px"></div>${spark('#fff')}</div>`;
+ return `<div class="t ${on}" data-k="${k}" style="--c:${x.c};--c2:${x.c2};--g:${x.g}"><div class="h"><div class="lb">${x.t}${x.sub?`<small>${x.sub}</small>`:''}</div><div class="ar">${chev}</div></div><div class="ico">${ICO[k]}</div><div class="v num">${x.p}<em>%</em></div><div class="s">${x.s}</div></div>`;}).join('');
+ const pn=document.getElementById('panel');document.querySelectorAll('.t').forEach(t=>t.onclick=()=>{OPEN=OPEN===t.dataset.k?null:t.dataset.k;render();if(OPEN)setTimeout(()=>pn.scrollIntoView({behavior:'smooth',block:'nearest'}),60);});
+ if(!OPEN){pn.style.display='none';return;}pn.style.display='';const x=K[OPEN];const L=M.slice();
+ const pc=v=>v==null?'—':v+'%';let cols,bar,sortV;
+ if(OPEN==='tot'){const c1='#3F2986',c2='#B9AEDB';sortV=m=>m.n;const m0=Math.max(1,...L.map(m=>m.n));
+  cols=[{h:'الإجمالي',v:m=>n(m.n),b:1},{h:'مغلق',c:c1,v:m=>n(m.done)},{h:'مفتوح',c:c2,v:m=>n(m.open)}];
+  bar=m=>`<div class="b" style="width:${m.n/m0*100}%"><i style="width:${P(m.done,m.n)}%;background:${c1}"></i><i style="width:${P(m.open,m.n)}%;background:${c2}"></i></div>`;}
+ else{const pr=m=>OPEN==='sat'?[m.sat[0],m.sat[1]]:[m[OPEN][0],m[OPEN][1]-m[OPEN][0]];const f=m=>{const [a,b]=pr(m);return a+b?P(a,a+b):null;};sortV=m=>f(m)??-1;
+  const c1=x.c,c2=OPEN==='sla'?'#BDEBEF':'#FCDDB4',c3='#D9D5E3',two=OPEN!=='wc';
+  const H={sla:['ضمن الزمن','خارج الزمن'],wc:['إغلاق خاطئ'],sat:['راضٍ','غير راضٍ']}[OPEN];
+  cols=[{h:H[0],c:c1,v:m=>n(pr(m)[0])}];if(two)cols.push({h:H[1],c:c2,v:m=>n(pr(m)[1])});if(OPEN==='sat')cols.push({h:'لم يقيّم',c:c3,v:m=>n(m.sat[2])});cols.push({h:'النسبة',v:m=>pc(f(m)),b:1,pc:1});
+  bar=m=>{const [a,b]=pr(m),t=a+b;return `<div class="b">${t?`<i style="width:${P(a,t)}%;background:${c1}"></i>${two?`<i style="width:${P(b,t)}%;background:${c2}"></i>`:''}`:''}</div>`;};}
+ L.sort((a,b)=>sortV(b)-sortV(a));
+ const gt=`grid-template-columns:28px 104px minmax(80px,1fr) ${cols.map(()=> '96px').join(' ')}`;
+ const head=`<div class="tr th" style="${gt}"><span></span><span>البلدية</span><span></span>${cols.map(c=>`<span class="c">${c.c?`<i style="background:${c.c}"></i>`:''}${c.h}</span>`).join('')}</div>`;
+ const rows=L.map((m,i)=>`<div class="tr" style="${gt}"><span class="k num">${i+1}</span><span class="n">${m.m}</span>${bar(m)}${cols.map(c=>`<span class="c num ${c.b?'bb':''} ${c.pc?'pcv':''}">${c.v(m)}</span>`).join('')}</div>`).join('');
+ pn.style.setProperty('--pc',x.c);
+ pn.innerHTML=`<div class="ph"><div><b>${x.t}</b></div></div><div class="tbl">${head}${rows}</div>`;}
+let dirty=false;const go=document.getElementById('dGo');dF.oninput=dT.oninput=()=>{dirty=true;go.classList.add('pend');};go.onclick=()=>{dirty=false;go.classList.remove('pend');render();};[dF,dT].forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')go.click();}));
+document.querySelectorAll('.dp').forEach(l=>l.addEventListener('click',e=>{const i=l.querySelector('input');if(e.target!==i){try{i.showPicker()}catch(_){i.focus()}}}));
+
+render();
+</script></body></html>
